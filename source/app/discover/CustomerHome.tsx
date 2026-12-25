@@ -11,8 +11,8 @@ const pub=(p:string)=>`${BASE}${p.replace(/^\//,"")}`;
 const ROLE_KEY="eventer_role";
 // Режим показа (demo.html): пустые полки не показываем.
 const SHOW=typeof location!=="undefined"&&new URLSearchParams(location.search).has("show");
-const API="https://hgzxowfegmvxqtryphbd.supabase.co/rest/v1/rpc/";
-const KEY="sb_publishable_LSSMoXyNchkWJ7c2gIdGxA_GRPdZcWX";
+const API="https://quzgkhzkrhdlyztzbgcc.supabase.co/rest/v1/rpc/";
+const KEY="sb_publishable_yPW7Hi5cmJSjWHe0HilopQ_YZKcKTEY";
 async function rpc<T>(name:string,body:unknown):Promise<T>{const r=await fetch(API+name,{method:"POST",headers:{apikey:KEY,"Content-Type":"application/json"},body:JSON.stringify(body)});if(!r.ok)throw new Error(String(r.status));return r.json()}
 
 type TypeCode="business"|"culture"|"public"|"corporate";

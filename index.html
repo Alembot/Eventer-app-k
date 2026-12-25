@@ -85,7 +85,7 @@ h2{font-size:17px;font-weight:700}
 <div class="wrap" id="app"><div class="bar"><span class="brand">EVENTER <i>Свадьба</i></span></div><div class="muted">Подключаюсь к базе…</div></div>
 
 <script>
-const PROJECT = "hgzxowfegmvxqtryphbd", SERVER = "Supabase";
+const PROJECT = "quzgkhzkrhdlyztzbgcc", SERVER = "Supabase";
 const app = document.getElementById("app");
 let mcp = null;
 
@@ -154,8 +154,8 @@ function errCopy(e) {
   if (c === "capability_disabled" || c === "capability_removed") return ["Здесь база недоступна", "Откройте страницу в Claude под своей учётной записью.", false];
   return ["Не удалось получить данные", "База не ответила вовремя. Попробуйте ещё раз.", true];
 }
-const API = "https://hgzxowfegmvxqtryphbd.supabase.co/rest/v1/rpc/";
-const KEY = "sb_publishable_LSSMoXyNchkWJ7c2gIdGxA_GRPdZcWX";
+const API = "https://quzgkhzkrhdlyztzbgcc.supabase.co/rest/v1/rpc/";
+const KEY = "sb_publishable_yPW7Hi5cmJSjWHe0HilopQ_YZKcKTEY";
 async function rpc(fn, body) {
   const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 20000);
   try {

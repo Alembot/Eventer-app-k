@@ -3,8 +3,8 @@ import {useEffect,useMemo,useState} from "react";
 import "./catalog.css";
 import "./venue-shelves.css";
 
-const API="https://hgzxowfegmvxqtryphbd.supabase.co/rest/v1/rpc/";
-const KEY="sb_publishable_LSSMoXyNchkWJ7c2gIdGxA_GRPdZcWX";
+const API="https://quzgkhzkrhdlyztzbgcc.supabase.co/rest/v1/rpc/";
+const KEY="sb_publishable_yPW7Hi5cmJSjWHe0HilopQ_YZKcKTEY";
 const BASE=import.meta.env.BASE_URL||"/";
 const categories=[
  ["venue","Площадки"],["organizer","Организаторы"],["host","Ведущие"],["photo","Фотографы"],["video","Видеографы"],["decor","Декор"],["dj","DJ"],["show","Артисты и шоу"],["dress","Платья"],["makeup","Красота"],["cake","Торты"],["catering","Кейтеринг"],["transport","Транспорт"],["ceremony","Регистрация"],["print","Приглашения"],["tech","Оборудование"]
